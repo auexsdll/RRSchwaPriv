@@ -1,3 +1,5 @@
+TR: Sağdaki releases kısmından indreceksiniz. 
+
 # SchwaPriv
 SchwaPriv is a private external overlay for ROB RUN on Windows. It is
 distributed as two signed-in-place executables:
