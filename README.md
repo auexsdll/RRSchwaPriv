@@ -1,4 +1,5 @@
 TR: Sağdaki releases kısmından indreceksiniz. 
+discord: @duygularsahte
 
 # SchwaPriv
 SchwaPriv is a private external overlay for ROB RUN on Windows. It is
@@ -45,6 +46,7 @@ The active key is saved in `%LOCALAPPDATA%\SchwaPriv\license.key`.
 A machine that never reaches the network keeps its last cached revocation list.
 Connect once after a key is revoked so the client can pick up the update.
 Keys, renewals and revocations: Discord @duygularsahte.
+Repository: https://github.com/auexsdll/RRSchwaPriv.
 Owner tools (not distributed)
 The licence generator is intentionally kept out of the release pair:
 Path	Purpose
@@ -63,23 +65,24 @@ Automatic updates
 tag is available it offers to download both EXEs, replaces them after the
 process exits and restarts itself. `SchwaDriver.exe` is updated by the same
 step.
-Configure the repository once in `RobRunAIO.ini`:
-```ini
-update_repo=owner/repository
-```
+Repository: https://github.com/auexsdll/RRSchwaPriv
 The compiled default is `SCHWA_UPDATE_REPO` in
-`2_src_port/schwa_version.h`. Release tags must be
-version numbers such as `v1.1.0`; assets must be named exactly
-`SchwaDriver.exe` and `SchwaPriv.exe`.
-An offline machine simply skips the check. No account or token is required;
-only public releases are read.
+`2_src_port/schwa_version.h`. It can be overridden
+per installation in `RobRunAIO.ini`:
+```ini
+update_repo=auexsdll/RRSchwaPriv
+```
+Release tags must be version numbers such as `1.1.0` or `v1.1.0`; assets must be
+named exactly `SchwaDriver.exe` and `SchwaPriv.exe`. The publishing steps, the
+version bump and the `revoked.txt` workflow are in RELEASE.md.
+An offline machine simply skips the check. Only public releases are read; no
+account or token is required.
 Controls
 Input	Action
 `F1`	Toggle the settings menu
 `Insert`	Toggle the overlay
 `End`	Quit
 Configured aim key	Hold for aim assistance when enabled
-
 Configured auto-steal key (default `E`)	Sent near a character when auto steal is enabled
 Settings live in `%LOCALAPPDATA%\SchwaPrivRobRun\CoreRR.cfg`. The schema in
 `menu_bridge.h` defines names, defaults and limits.
@@ -153,8 +156,4 @@ Legal
 Original project code is released under the MIT License. Bundled and
 derived third-party components keep their own terms; see
 THIRD_PARTY_NOTICES.md.
-Using an overlay in a live game can violate the game's rules. Privileged memory
-operations can destabilise Windows. A successful local write proves only that
-operation's observed result; it does not prove server acceptance or system
-stability.
-Discord: @duygularsahte
+Using an overlay in a live ga
