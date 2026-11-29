@@ -1,0 +1,7 @@
+# SchwaPriv revoked keys.
+# One 8-digit hexadecimal key id per line. The client downloads this
+# file from the repository and refuses any listed id.
+# Deleting a key here keeps its id listed, so it stays revoked.
+
+19CBE023
+4ECE1A52
