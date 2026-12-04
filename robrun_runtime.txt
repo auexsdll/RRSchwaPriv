@@ -1,0 +1,12 @@
+# written by RobRunESP; delete to force a rescan
+class_camera=0x1F1224C1100
+class_char=0x1F1220141C0
+class_world=0x1F121FB91A0
+pid=12316
+world=0x1F3B6FA9000
+camera=0x1F3B7E189A0
+fov_x100=6000
+scan_name_lo=0x13800000000
+scan_name_hi=0x13A00000000
+scan_inst_lo=0x13A00000000
+scan_inst_hi=0x13E00000000

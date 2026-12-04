@@ -1,0 +1,14 @@
+#include "app_resources.h"
+#include "brand_resources.h"
+IDR_MENU_HTML  RCDATA "menu.html"
+IDR_BRAND_PNG  RCDATA "brand\\brand.png"
+IDR_FONT_SPACE RCDATA "brand\\SpaceGrotesk.ttf"
+IDR_FONT_INTER RCDATA "brand\\Inter.ttf"
+#define X(name, path) name RCDATA path
+#include "hud_icons.inc"
+#undef X
+#define X(name, path) name RCDATA path
+#include "vehicle_icons.inc"
+#undef X
+1 ICON "brand\\brand.ico"
+1 24 "app.manifest"
