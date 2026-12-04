@@ -11,7 +11,7 @@
 /* Human readable version, also used as the tag comparison basis.
  * A build may override it (/DSCHWA_VERSION=...) for tests. */
 #ifndef SCHWA_VERSION
-#define SCHWA_VERSION   L"2.4.2"
+#define SCHWA_VERSION   L"2.4.3"
 #endif
 
 /* Product slug on the licence platform. Every verify/heartbeat call sends this
